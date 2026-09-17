@@ -1,15 +1,15 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is GOPIKRISHNA PINNI
 ==========================================================================================================================================
 
-Java Full Stack and DevOps Engineer
+Software Engineer and DevOps Engineer
 -----------------------------------
 
-Java Full Stack Developer & DevOps Engineer passionate about building scalable, secure, and high-performance applications and cloud infrastructure. Skilled in Java, Spring Boot, REST APIs, Microservices, React, AWS, Docker, Kubernetes, Jenkins, GitHub Actions, and CI/CD practices. Experienced in developing, deploying, and maintaining modern cloud-native applications using DevOps methodologies. Strong understanding of containerization, orchestration, Infrastructure as Code (IaC), automation, monitoring, and system reliability. Focused on delivering efficient, production-ready solutions with a strong problem-solving mindset. Continuously learning emerging technologies in software development, cloud engineering, DevOps automation, and Site Reliability Engineering (SRE). Open to collaborating on full-stack development, cloud, DevOps, and open-source projects.
+Associate Software Engineer with 2 years of experience in Java backend development, REST API development, database management, CI/CD automation, and deployment support. Experienced in building enterprise healthcare applications using Spring Boot, MySQL, Docker, Jenkins . Skilled in developing scalable backend services, supporting automated deployments, and troubleshooting production issues. Currently expanding expertise in AWS, Kubernetes, Infrastructure Automation, and Cloud DevOps practices.
 
 * 🌍  I'm based in Hyderabad
-* ✉️  You can contact me at [gopikrishnapinni0493@gmail.com](mailto:gopikrishnapinni0493@gmail.com)
-* 🧠  I'm currently learning AWS Certified Cloud Practitioner
-* 👥  I'm looking to collaborate on Passionate about collaborating on software development, cloud engineering, DevOps practices, and innovative technology solutions.
+* ✉️  You can contact me at [mrgopikrishnapinni93@gmail.com](mailto:mrgopikrishnapinni93@gmail.com)
+* 🧠  I'm currently learning Certified Kubernetes Administrator.
+* 👥  I'm looking for a role that offers greater technical challenges and more opportunities to work with modern DevOps technologies such as AWS, Kubernetes, Terraform, and CI/CD. I want to continue growing my skills while contributing to larger-scale projects.
 * 💬  Ask me about Strong understanding of Software Development Life Cycle (SDLC), Agile methodologies, and DevOps practices.
 
 <p align="left">
